@@ -1,0 +1,28 @@
+{
+  "accepted": [
+    {
+      "item": "RX1",
+      "units": 8
+    },
+    {
+      "item": "RX2",
+      "units": 5
+    }
+  ],
+  "quarantine": [
+    {
+      "source": {
+        "version": 3
+      },
+      "reason": "Unsupported version"
+    },
+    {
+      "source": {
+        "version": 2,
+        "product_id": "RX3",
+        "units": -1
+      },
+      "reason": "Invalid item or units"
+    }
+  ]
+}
